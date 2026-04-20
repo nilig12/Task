@@ -27,8 +27,11 @@ const cartSlice = createSlice({
             const item = state.cartItems.find((item) => item.id === action.payload)
             if (item && item.quantity > 1) item.quantity -= 1
         },
+        clearCart: (state) => {
+            state.cartItems = []
+        },
     },
 })
 
-export const { addToCart, removeFromCart, incrementQuantity, decrementQuantity } = cartSlice.actions
+export const { addToCart, removeFromCart, incrementQuantity, decrementQuantity, clearCart } = cartSlice.actions
 export default cartSlice.reducer

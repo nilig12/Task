@@ -1,7 +1,7 @@
 import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
-import { removeFromCart, incrementQuantity, decrementQuantity } from "../features/cart/cartSlice";
+import { removeFromCart, incrementQuantity, decrementQuantity, clearCart } from "../features/cart/cartSlice";
 import { toast } from "react-toastify";
 import Navbar from "../components/Navbar";
 
@@ -19,7 +19,9 @@ const Cart = () => {
     };
 
     const handleCheckout = () => {
+        dispatch(clearCart());
         toast.success("Order placed successfully!");
+        navigate("/home");
     };
 
     return (
