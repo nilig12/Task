@@ -1,16 +1,85 @@
-# React + Vite
+# ShopApp - E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce web application built with React, Redux Toolkit, and Vite. Browse products, filter by categories, manage your cart, and place orders with a clean and responsive UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **User Authentication** - Login and registration with protected routes
+- **Product Browsing** - View products with pagination and category filtering
+- **Shopping Cart** - Add/remove items, adjust quantities, and view order summary
+- **Product Details** - Modal view with detailed product information
+- **Responsive Design** - Built with Tailwind CSS for mobile and desktop
+- **State Management** - Redux Toolkit for global state
+- **Toast Notifications** - Real-time feedback using react-toastify
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** - UI library
+- **Vite** - Build tool with HMR
+- **Redux Toolkit** - State management
+- **React Router** - Client-side routing
+- **Axios** - HTTP requests
+- **Tailwind CSS** - Styling
+- **Lucide React** - Icons
+- **React Toastify** - Notifications
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+frontend/
+├── src/
+│   ├── app/              # Redux store configuration
+│   ├── components/       # Reusable components (Login, Register, Navbar, etc.)
+│   ├── features/         # Redux slices (auth, cart, product)
+│   ├── pages/            # Page components (Home, Cart, Landing, Dashboard)
+│   ├── utils/            # Axios instance and utilities
+│   ├── App.jsx           # Main app component with routes
+│   └── main.jsx          # Entry point
+├── public/               # Static assets
+└── package.json          # Dependencies
+```
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/nilig12/Task.git
+cd Task/frontend
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Run the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser at `http://localhost:5173`
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Demo Credentials
+
+- **Username:** emilys
+- **Password:** emilyspass
+
+## Routes
+
+- `/` - Landing page
+- `/login` - User login
+- `/register` - User registration
+- `/home` - Product listing (protected)
+- `/cart` - Shopping cart (protected)
+- `/dashboard` - User dashboard
+
+## License
+
+This project is private and not licensed for public use.
